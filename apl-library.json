@@ -1,0 +1,20 @@
+{
+  "name": "llm_price",
+  "package": "llm-price",
+  "version": "1.0.0",
+  "title": "مكتبة llm_price — مكتبة llm_price للغة APL للغة APL",
+  "description": "مكتبة llm_price للغة APL. كلمات عربية للغة APL تلف حزمة llm_price.",
+  "entry": "llm_price_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llm-price"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llm_price"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llm_price"
+}
